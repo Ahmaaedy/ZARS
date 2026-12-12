@@ -21,7 +21,7 @@ def build_parser(manifest):
         name = param["name"]
         ptype = param.get("type", "string")
         if ptype == "boolean":
-            # nargs="?" + const so all three call styles work: a bare flag
+            # nargs="?" + const so all threecall styles work: a bare flag
             # (`--search`), an explicit value (`--search True` as the executor
             # passes it), and `--search False` to turn it off.
             ap.add_argument(
