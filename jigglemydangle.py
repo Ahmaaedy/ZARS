@@ -4,6 +4,6 @@ query = "latest tech news"
 client = Client()
 response = client.chat.completions.create(
     model="gpt-4",
-    messages=[{"role": "user", "content": f"Search the web and summarize in less than 100 words: {query}"}]
+    messages=[{"role": "user", "content": f"Search the web and summarize in less than 1asd00 words: {query}"}]
 )
 print(response.choices[0].message.content)
